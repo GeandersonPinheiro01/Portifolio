@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geanderson Pinheiro | Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar" id="navbar">
+        <nav class="container">
+            <div class="logo">Geanderson<span>.dev</span></div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>🧑‍💻 Portfólio Pessoal</h1>
+            <p>Focado em Desenvolvimento Web e aprimorando habilidades.</p>
+        </section>
+
+        <section id="sobre" class="section-card">
+            <h2>📖 Sobre o projeto</h2>
+            <p>Este portfólio foi desenvolvido com <strong>HTML5, CSS3 e JavaScript puro</strong>. O foco é aplicar tags semânticas e manter um código limpo enquanto exploro novas técnicas de estilização e interatividade.</p>
+            <p class="status-msg"> O site está em constante evolução. </p>
+        </section>
+
+        <section class="section-card">
+            <h2> Tecnologias utilizadas</h2>
+            <div class="tech-stack">
+                <span class="badge">HTML5</span>
+                <span class="badge">CSS3</span>
+                <span class="badge">JavaScript</span>
+            </div>
+        </section>
+
+        <section id="projetos" class="section-card">
+            <h2> Funcionalidades</h2>
+            <ul class="feature-list">
+                <li>Estrutura semântica para melhor SEO</li>
+                <li>Layout responsivo (PC e Celular)</li>
+                <li>Formulário de contato funcional</li>
+                <li>Scroll suave entre seções</li>
+            </ul>
+        </section>
+
+        <div class="warning-box">
+            <h3>🚧 Em desenvolvimento</h3>
+            <p>Parte da minha jornada de aprendizado constante. Design e funcionalidades melhorados a cada commit. ✨</p>
+        </div>
+
+        <section id="contato" class="section-card">
+            <h2>📬 Contato</h2>
+            <p>Mande uma mensagem direta ou me encontre nas redes sociais:</p>
+
+            <form id="contact-form" action="https://formspree.io/f/seu-id-aqui" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="name" placeholder="Seu nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="_replyto" placeholder="seu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="message" rows="4" placeholder="Como posso ajudar?" required></textarea>
+                </div>
+                <button type="submit" id="submit-btn" class="btn-primary">Enviar Mensagem</button>
+            </form>
+
+            <hr class="divider">
+
+            <div class="social-links">
+                <a href="https://wa.me/5585991067123?text=Olá%20Geanderson,%20vim%20pelo%20seu%20portfólio!" target="_blank" class="btn-whatsapp">WhatsApp</a>
+                <a href="https://www.linkedin.com/in/geanderson-pinheiro/" target="_blank" class="btn-outline">LinkedIn</a>
+                <a href="https://github.com/GeandersonPinheiro01" target="_blank" class="btn-outline">GitHub</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 - Geanderson Pinheiro Nobre. Pacajus/CE</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

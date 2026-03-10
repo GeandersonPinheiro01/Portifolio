@@ -1,0 +1,82 @@
+:root {
+    --primary: #2563eb;
+    --whatsapp: #25d366;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --text-muted: #64748b;
+    --border: #e2e8f0;
+    --warn-bg: #fffbeb;
+    --warn-border: #f59e0b;
+}
+
+html { scroll-behavior: smooth; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+
+.navbar {
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    padding: 1.2rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: 0.3s ease;
+}
+.navbar .container { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.5rem; font-weight: 700; }
+.logo span { color: var(--primary); }
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-links a { text-decoration: none; color: var(--text); font-weight: 500; transition: 0.3s; }
+.nav-links a:hover { color: var(--primary); }
+
+.hero { text-align: center; padding: 70px 0; }
+.section-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+.section-card h2 { margin-bottom: 15px; border-left: 4px solid var(--primary); padding-left: 15px; }
+
+.tech-stack { display: flex; gap: 10px; margin-top: 10px; }
+.badge { background: #dbeafe; color: var(--primary); padding: 6px 16px; border-radius: 20px; font-weight: 600; font-size: 0.85rem; }
+
+.contact-form { display: flex; flex-direction: column; gap: 15px; margin: 25px 0; }
+.form-group { display: flex; flex-direction: column; gap: 5px; }
+.form-group input, .form-group textarea {
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: inherit;
+    transition: 0.3s;
+}
+.form-group input:focus, .form-group textarea:focus { border-color: var(--primary); outline: none; box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1); }
+
+.btn-primary, .btn-whatsapp, .btn-outline {
+    padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600;
+    display: inline-block; transition: 0.3s; border: none; cursor: pointer;
+}
+.btn-primary { background: var(--primary); color: white; }
+.btn-whatsapp { background: var(--whatsapp); color: white; }
+.btn-outline { border: 1px solid var(--border); color: var(--text); }
+.btn-primary:hover, .btn-whatsapp:hover { transform: translateY(-2px); opacity: 0.9; }
+
+.divider { border: 0; border-top: 1px solid var(--border); margin: 30px 0; }
+.warning-box { background: var(--warn-bg); border: 1px solid var(--warn-border); padding: 20px; border-radius: 8px; margin-bottom: 25px; }
+.footer { text-align: center; padding: 40px 0; color: var(--text-muted); font-size: 0.9rem; }
+
+@media (max-width: 600px) {
+    .navbar .container { flex-direction: column; gap: 15px; }
+    .social-links { display: grid; gap: 10px; }
+}
